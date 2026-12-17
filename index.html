@@ -3,151 +3,72 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Osobní zodpovědnost (ale fakt)</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Osobní zodpovědnost</title>
   <style>
     :root {
-      --bg: #fff9e9;
-      --paper: #ffffff;
-      --text: #2b2b2b;
-      --muted: #5f5f5f;
-      --green: #2f9e5f;
-      --yellow: #ffd54a;
-      --pink: #ff7eb6;
-      --blue: #6ecbff;
-      --orange: #ffb156;
-      --shadow: 6px 6px 0 #2b2b2b;
-      --border: 3px solid #2b2b2b;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --bg: #ffffff;
+      --soft: #f8fafc;
+      --accent: #2f7d57;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: "Nunito", system-ui, -apple-system, sans-serif;
-      background:
-        radial-gradient(circle at 10% 10%, #fff1b8 0 120px, transparent 121px),
-        radial-gradient(circle at 90% 20%, #d8f5e3 0 100px, transparent 101px),
-        radial-gradient(circle at 20% 85%, #ffe0ef 0 110px, transparent 111px),
-        var(--bg);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.45;
-      overflow-x: hidden;
+      line-height: 1.55;
     }
     .page {
-      max-width: 1000px;
+      max-width: 960px;
       margin: 0 auto;
-      padding: 36px 20px 64px;
+      padding: 32px 20px 56px;
     }
-    .hero {
-      text-align: center;
-      padding: 28px 10px 10px;
-    }
-    .sticker {
-      display: inline-block;
-      background: var(--yellow);
-      border: var(--border);
-      box-shadow: 4px 4px 0 #2b2b2b;
-      padding: 8px 16px;
-      font-weight: 800;
-      font-size: 14px;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      transform: rotate(-2deg);
-      margin-bottom: 18px;
-    }
-    h1 {
-      font-family: "Baloo 2", cursive;
-      font-size: clamp(42px, 8vw, 86px);
-      line-height: 0.95;
-      margin: 0;
-      letter-spacing: -0.01em;
-    }
-    h1 .line2 {
-      display: block;
-      color: var(--green);
-      transform: rotate(-1deg);
-    }
-    .hero p {
-      margin: 22px auto 0;
-      max-width: 700px;
-      font-size: clamp(18px, 2.5vw, 24px);
-      color: #3f3f3f;
-      font-weight: 600;
-    }
-    .hero .small {
-      display: block;
-      margin-top: 10px;
-      font-size: 16px;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .meme-card {
-      margin: 34px auto 0;
+    .top-image {
+      margin: 0 auto 28px;
       max-width: 760px;
-      background: var(--paper);
-      border: var(--border);
-      border-radius: 18px;
-      box-shadow: var(--shadow);
-      padding: 14px;
-      transform: rotate(0.6deg);
     }
-    .meme-card .tag {
-      display: inline-block;
-      font-family: "Baloo 2", cursive;
-      font-size: 20px;
-      background: var(--pink);
-      border: 2px solid #2b2b2b;
-      padding: 4px 14px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-      transform: rotate(-2deg);
-    }
-    .meme-card img {
+    .top-image img {
       display: block;
       width: 100%;
       height: auto;
-      border-radius: 10px;
-      border: 2px solid #2b2b2b;
-      background: #eee;
+      border-radius: 12px;
     }
-    .meme-card .meme-caption {
-      margin: 12px 4px 4px;
+    .hero {
       text-align: center;
-      font-size: 16px;
-      font-weight: 700;
-      color: #444;
+      margin-bottom: 32px;
     }
-
-    .video-section {
-      margin: 42px auto 0;
-      max-width: 900px;
+    .eyebrow {
+      margin: 0 0 10px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
     }
-    .section-title {
-      font-family: "Baloo 2", cursive;
-      font-size: clamp(28px, 4.5vw, 44px);
-      margin: 0 0 14px;
-      text-align: center;
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 56px);
       line-height: 1.1;
+      letter-spacing: -0.02em;
     }
-    .section-title .pill {
-      display: inline-block;
-      background: var(--blue);
-      border: 2px solid #2b2b2b;
-      padding: 2px 14px;
-      border-radius: 999px;
-      font-size: 0.55em;
-      vertical-align: middle;
-      margin-left: 6px;
-      transform: rotate(2deg);
+    .lead {
+      margin: 14px auto 0;
+      max-width: 620px;
+      font-size: 18px;
+      color: var(--muted);
+    }
+    .video-section {
+      max-width: 900px;
+      margin: 0 auto;
     }
     .video-wrap {
       background: #000;
-      border: var(--border);
-      border-radius: 18px;
+      border-radius: 12px;
       overflow: hidden;
-      box-shadow: var(--shadow);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
     }
     video {
       display: block;
@@ -155,140 +76,91 @@
       max-height: 72vh;
       background: #000;
     }
-    .video-note {
-      text-align: center;
-      margin-top: 14px;
-      font-size: 16px;
-      font-weight: 700;
-      color: #555;
-    }
-
     .points {
-      margin: 56px auto 0;
-      max-width: 980px;
+      margin-top: 52px;
     }
-    .points-head {
+    .points h2 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.2;
       text-align: center;
-      margin-bottom: 26px;
     }
-    .points-head p {
-      margin: 10px 0 0;
-      font-size: 18px;
+    .points .intro {
+      margin: 0 0 28px;
+      text-align: center;
       color: var(--muted);
-      font-weight: 600;
+      font-size: 17px;
     }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 18px;
+      gap: 16px;
     }
     .card {
-      background: var(--paper);
-      border: var(--border);
-      border-radius: 16px;
-      padding: 20px 18px 18px;
-      box-shadow: 5px 5px 0 #2b2b2b;
-      transition: transform 0.12s ease;
-    }
-    .card:hover { transform: translate(-2px, -2px) rotate(-0.3deg); }
-    .card .num {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 42px;
-      height: 42px;
-      padding: 0 10px;
+      background: var(--soft);
+      border: 1px solid var(--line);
       border-radius: 12px;
-      border: 2px solid #2b2b2b;
-      font-family: "Baloo 2", cursive;
-      font-size: 22px;
-      font-weight: 800;
-      line-height: 1;
-      margin-bottom: 12px;
+      padding: 20px;
     }
-    .card:nth-child(1) .num { background: #b9f0c8; }
-    .card:nth-child(2) .num { background: #cfe8ff; }
-    .card:nth-child(3) .num { background: #ffe08a; }
-    .card:nth-child(4) .num { background: #ffd0a8; }
-    .card:nth-child(5) .num { background: #bfefff; }
-    .card:nth-child(6) .num { background: #d7d8ff; }
-    .card:nth-child(7) .num { background: #ffc6dd; }
+    .num {
+      display: inline-block;
+      margin-bottom: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+    }
     .card h3 {
       margin: 0 0 8px;
-      font-family: "Baloo 2", cursive;
-      font-size: 24px;
-      line-height: 1.15;
+      font-size: 20px;
+      line-height: 1.25;
     }
     .card p {
       margin: 0;
-      font-size: 16px;
-      color: #444;
+      color: #4b5563;
+      font-size: 15px;
     }
-    .card .why {
+    .card p + p {
       margin-top: 10px;
+      color: var(--muted);
       font-size: 14px;
-      font-weight: 700;
-      color: #2f7a52;
     }
-
     .closing {
-      margin-top: 52px;
+      margin-top: 44px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
       text-align: center;
-      background: #fff;
-      border: var(--border);
-      border-radius: 20px;
-      box-shadow: var(--shadow);
-      padding: 30px 20px;
-      transform: rotate(-0.5deg);
-    }
-    .closing h2 {
-      margin: 0;
-      font-family: "Baloo 2", cursive;
-      font-size: clamp(30px, 5vw, 54px);
-      line-height: 1.1;
     }
     .closing p {
-      margin: 12px 0 0;
-      font-size: 20px;
-      font-weight: 700;
-      color: #444;
+      margin: 0;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.3;
     }
-    footer {
-      margin-top: 34px;
-      text-align: center;
-      font-size: 14px;
-      font-weight: 700;
-      color: #777;
+    .closing .small {
+      margin-top: 10px;
+      font-size: 16px;
+      font-weight: 400;
+      color: var(--muted);
     }
     @media (max-width: 600px) {
-      .page { padding: 24px 14px 48px; }
-      .meme-card { padding: 10px; }
-      .card { padding: 18px 16px; }
+      .page { padding: 20px 16px 44px; }
+      .lead { font-size: 17px; }
     }
   </style>
 </head>
 <body>
   <main class="page">
-    <section class="hero">
-      <div class="sticker">Projektový den 🌍</div>
-      <h1>
-        Osobní zodpovědnost
-        <span class="line2">začíná u mě.</span>
-      </h1>
-      <p>
-        Planeta se nespasí sama. Ale klid, stačí pár malých věcí.
-        <span class="small">(A ano, i to vypnutí světla se počítá. Fakt.)</span>
-      </p>
-    </section>
+    <div class="top-image">
+      <img src="image.jpeg" alt="Obrázek">
+    </div>
 
-    <section class="meme-card" aria-label="Obrázek">
-      <div class="tag">mood dneška 😎</div>
-      <img src="image.jpeg" alt="Meme obrázek k tématu osobní zodpovědnosti">
-      <p class="meme-caption">Když řekneš „to je jedno“... ale planeta: 👀</p>
-    </section>
+    <header class="hero">
+      <p class="eyebrow">Projektový den</p>
+      <h1>Osobní zodpovědnost<br>začíná u mě</h1>
+      <p class="lead">Malé každodenní kroky, které mají smysl.</p>
+    </header>
 
     <section class="video-section" aria-label="Video">
-      <h2 class="section-title">Podívej se na video <span class="pill">worth it</span></h2>
       <div class="video-wrap">
         <video controls preload="metadata" playsinline>
           <source src="video.mp4" type="video/mp4">
@@ -296,75 +168,68 @@
           <a href="video.mp4">Stáhněte si video</a>.
         </video>
       </div>
-      <p class="video-note">2 minuty videa &gt; 2 roky výmluv.</p>
     </section>
 
     <section class="points" aria-label="7 kroků osobní zodpovědnosti">
-      <div class="points-head">
-        <h2 class="section-title">7 malých kroků, žádný hrdinství</h2>
-        <p>Osobní zodpovědnost z videa v kostce (a bez kázání).</p>
-      </div>
+      <h2>7 malých kroků</h2>
+      <p class="intro">Jednoduché věci, kterými může začít každý.</p>
 
       <div class="grid">
         <article class="card">
-          <div class="num">1</div>
+          <div class="num">1.</div>
           <h3>Třídění odpadu</h3>
-          <p>Koš není Pokémon — nemusíš chytit všechno do jednoho.</p>
-          <p class="why">Proč: Když třídíme, věci se můžou znovu použít a nekončí zbytečně na skládce.</p>
+          <p>Dávat odpad do správných kontejnerů a nenechávat všechno v jednom koši.</p>
+          <p>Proč je to důležité: Vytříděné materiály se dají znovu využít a nevzniká tolik odpadu na skládkách.</p>
         </article>
 
         <article class="card">
-          <div class="num">2</div>
+          <div class="num">2.</div>
           <h3>Větrání krátce a rychle</h3>
-          <p>Okno dokořán na pár minut, ne celodenní režim „mrazák“.</p>
-          <p class="why">Proč: Rychlé větrání vymění vzduch, ale nenechá utéct všechno teplo.</p>
+          <p>Větrat radši chvilku dokořán než mít okno otevřené dlouho.</p>
+          <p>Proč je to důležité: Vzduch se rychle vymění a z místnosti neunikne zbytečně moc tepla.</p>
         </article>
 
         <article class="card">
-          <div class="num">3</div>
+          <div class="num">3.</div>
           <h3>Šetři elektřinu – odpoj nepoužívané</h3>
-          <p>Nabíječka v zásuvce jen tak? Tichý žrout energie na volné noze.</p>
-          <p class="why">Proč: Spotřebiče v pohotovosti zbytečně tahají proud, i když „nic nedělají“.</p>
+          <p>Odpojovat nabíječky a spotřebiče, které se zrovna nepoužívají.</p>
+          <p>Proč je to důležité: I spotřebiče v pohotovostním režimu odebírají energii zbytečně.</p>
         </article>
 
         <article class="card">
-          <div class="num">4</div>
+          <div class="num">4.</div>
           <h3>Šetři elektřinu – zhasínej při odchodu</h3>
-          <p>Poslední vypne. Neosvětluj prázdný pokoj pro ducha.</p>
-          <p class="why">Proč: Zhasnuté světlo = méně zbytečné spotřeby a nižší účet.</p>
+          <p>Při odchodu z místnosti zhasnout.</p>
+          <p>Proč je to důležité: Šetří to energii a snižuje to zbytečnou spotřebu.</p>
         </article>
 
         <article class="card">
-          <div class="num">5</div>
+          <div class="num">5.</div>
           <h3>Mysli na vodu – zastav proud při mydlení</h3>
-          <p>Pěna ti uteče i bez soundtracku tekoucí vody.</p>
-          <p class="why">Proč: Při mydlení poteče litrů zbytečně moc, i když ji zrovna nepoužíváš.</p>
+          <p>Při mydlení rukou nebo sprchování vodu na chvíli vypnout.</p>
+          <p>Proč je to důležité: Ušetří se tím velké množství vody, která by jinak odtekla bez využití.</p>
         </article>
 
         <article class="card">
-          <div class="num">6</div>
+          <div class="num">6.</div>
           <h3>Mysli na vodu – nenechej ji přetékat</h3>
-          <p>Vana není bazén. Když přeteče, ryby to stejně neocení.</p>
-          <p class="why">Proč: Zbytečně vypuštěná voda je škoda – její čištění stojí energii i peníze.</p>
+          <p>Hlídát si napouštění vody a nenechávat ji zbytečně téct.</p>
+          <p>Proč je to důležité: Pitná voda je vzácná a její čištění i doprava stojí energii.</p>
         </article>
 
         <article class="card">
-          <div class="num">7</div>
+          <div class="num">7.</div>
           <h3>Znovupoužitelnost je důležitá</h3>
-          <p>Flaška na opakování &gt; PETka na jedno kolo. Stylovka i záchrana.</p>
-          <p class="why">Proč: Znovupoužitelná lahev šetří odpad i suroviny na výrobu jednorázových lahví.</p>
+          <p>Raději sáhnout po znovupoužitelné lahvi než po jednorázové PETce.</p>
+          <p>Proč je to důležité: Méně jednorázového odpadu znamená menší zátěž pro životní prostředí.</p>
         </article>
       </div>
     </section>
 
-    <section class="closing">
-      <h2>Sedm malých rozhodnutí.<br>Jeden velký rozdíl.</h2>
-      <p>Osobní zodpovědnost začíná u tebe. 💪</p>
-    </section>
-
-    <footer>
-      Projektový den &bull; Osobní zodpovědnost
-    </footer>
+    <div class="closing">
+      <p>Sedm malých rozhodnutí. Jeden velký rozdíl.</p>
+      <p class="small">Osobní zodpovědnost začíná u tebe.</p>
+    </div>
   </main>
 </body>
 </html>
